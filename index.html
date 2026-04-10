@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>NexaGrow – Digital Marketing & eCommerce</title>
+  <link rel="stylesheet" href="style.css"/>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+</head>
+<body>
+
+<!-- ═══════════════════════════ LOGIN PAGE ═══════════════════════════ -->
+<div id="loginPage" class="login-page">
+  <div id="particles-js"></div>
+
+  <div class="login-container">
+    <!-- Left Panel -->
+    <div class="login-left">
+      <div class="login-left-overlay"></div>
+      <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200&q=80" alt="bg" class="login-bg-img"/>
+      <div class="login-left-content">
+        <div class="brand-logo">
+          <span class="logo-icon">⚡</span>
+          <span class="logo-text">NexaGrow</span>
+        </div>
+        <h1 class="login-headline">Grow Your<br/><span class="gradient-text">Business Online</span></h1>
+        <p class="login-sub">Supercharge your brand with AI-powered marketing, analytics, and eCommerce solutions.</p>
+        <div class="login-stats">
+          <div class="stat"><span class="stat-num">10K+</span><span class="stat-label">Clients</span></div>
+          <div class="stat"><span class="stat-num">98%</span><span class="stat-label">Satisfaction</span></div>
+          <div class="stat"><span class="stat-num">5x</span><span class="stat-label">ROI Avg</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Panel -->
+    <div class="login-right">
+      <div class="login-form-box glass">
+        <h2 class="form-title">Welcome Back 👋</h2>
+        <p class="form-sub">Sign in to your dashboard</p>
+
+        <form id="loginForm" novalidate>
+          <div class="input-group">
+            <span class="input-icon">👤</span>
+            <input type="text" id="fullName" placeholder="Full Name" required/>
+          </div>
+          <div class="input-group">
+            <span class="input-icon">✉️</span>
+            <input type="email" id="email" placeholder="Email Address" required/>
+          </div>
+          <div class="input-group">
+            <span class="input-icon">📱</span>
+            <input type="tel" id="phone" placeholder="Phone Number" required/>
+          </div>
+          <p class="error-msg" id="errorMsg"></p>
+          <button type="submit" class="btn-glow">
+            <span>Get Started</span>
+            <span class="btn-arrow">→</span>
+          </button>
+        </form>
+
+        <p class="form-footer">By continuing, you agree to our <a href="#">Terms</a> & <a href="#">Privacy Policy</a></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════ MAIN SITE ═══════════════════════════ -->
+<div id="mainSite" class="hidden">
+
+  <!-- NAV -->
+  <nav class="navbar glass-nav" id="navbar">
+    <div class="nav-brand">
+      <span class="logo-icon">⚡</span>
+      <span class="logo-text">NexaGrow</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#analytics">Analytics</a></li>
+      <li><a href="#testimonials">Reviews</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <span id="userGreet" class="user-greet"></span>
+      <button class="btn-outline" onclick="logout()">Logout</button>
+    </div>
+    <button class="hamburger" id="hamburger" onclick="toggleMenu()">☰</button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1600&q=80" alt="hero"/>
+      <div class="hero-overlay"></div>
+    </div>
+    <div id="particles-hero"></div>
+    <div class="hero-content animate-fadein">
+      <div class="hero-badge">🚀 #1 Digital Growth Platform</div>
+      <h1 class="hero-title">Scale Your Brand<br/><span class="gradient-text">Beyond Limits</span></h1>
+      <p class="hero-desc">AI-powered SEO, social media, paid ads & eCommerce solutions that deliver measurable results for modern businesses.</p>
+      <div class="hero-btns">
+        <a href="#services" class="btn-glow">Explore Services <span>→</span></a>
+        <a href="#pricing" class="btn-outline-hero">View Pricing</a>
+      </div>
+      <div class="hero-metrics">
+        <div class="metric"><span class="metric-val">$2.4M+</span><span class="metric-lbl">Revenue Generated</span></div>
+        <div class="metric-divider"></div>
+        <div class="metric"><span class="metric-val">10K+</span><span class="metric-lbl">Happy Clients</span></div>
+        <div class="metric-divider"></div>
+        <div class="metric"><span class="metric-val">150+</span><span class="metric-lbl">Countries</span></div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-dot"></div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section" id="services">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What We Do</span>
+        <h2 class="section-title">Our <span class="gradient-text">Services</span></h2>
+        <p class="section-sub">End-to-end digital solutions crafted to accelerate your growth</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card glass" data-delay="0">
+          <div class="card-icon" style="--c:#00d4ff">🔍</div>
+          <h3>SEO Optimization</h3>
+          <p>Dominate search rankings with technical SEO, content strategy, and link building that drives organic traffic.</p>
+          <ul class="card-features">
+            <li>✓ Keyword Research</li>
+            <li>✓ On-Page SEO</li>
+            <li>✓ Backlink Building</li>
+          </ul>
+          <a href="#" class="card-link">Learn More →</a>
+        </div>
+        <div class="service-card glass" data-delay="100">
+          <div class="card-icon" style="--c:#7c3aed">📱</div>
+          <h3>Social Media</h3>
+          <p>Build a powerful social presence with data-driven content, community management, and viral campaigns.</p>
+          <ul class="card-features">
+            <li>✓ Content Creation</li>
+            <li>✓ Community Growth</li>
+            <li>✓ Influencer Outreach</li>
+          </ul>
+          <a href="#" class="card-link">Learn More →</a>
+        </div>
+        <div class="service-card glass" data-delay="200">
+          <div class="card-icon" style="--c:#f59e0b">📊</div>
+          <h3>Paid Advertising</h3>
+          <p>Maximize ROI with precision-targeted Google, Meta, and TikTok ad campaigns managed by experts.</p>
+          <ul class="card-features">
+            <li>✓ Google Ads</li>
+            <li>✓ Meta Ads</li>
+            <li>✓ Retargeting</li>
+          </ul>
+          <a href="#" class="card-link">Learn More →</a>
+        </div>
+        <div class="service-card glass" data-delay="300">
+          <div class="card-icon" style="--c:#10b981">💻</div>
+          <h3>Web Development</h3>
+          <p>High-converting websites and eCommerce stores built with cutting-edge tech and stunning design.</p>
+          <ul class="card-features">
+            <li>✓ Custom Design</li>
+            <li>✓ eCommerce Stores</li>
+            <li>✓ Speed Optimized</li>
+          </ul>
+          <a href="#" class="card-link">Learn More →</a>
+        </div>
+        <div class="service-card glass" data-delay="400">
+          <div class="card-icon" style="--c:#ef4444">✉️</div>
+          <h3>Email Marketing</h3>
+          <p>Automated email sequences and newsletters that nurture leads and convert them into loyal customers.</p>
+          <ul class="card-features">
+            <li>✓ Automation Flows</li>
+            <li>✓ A/B Testing</li>
+            <li>✓ Analytics</li>
+          </ul>
+          <a href="#" class="card-link">Learn More →</a>
+        </div>
+        <div class="service-card glass" data-delay="500">
+          <div class="card-icon" style="--c:#06b6d4">📈</div>
+          <h3>Analytics & BI</h3>
+          <p>Real-time dashboards and business intelligence reports that turn raw data into actionable insights.</p>
+          <ul class="card-features">
+            <li>✓ Custom Dashboards</li>
+            <li>✓ Conversion Tracking</li>
+            <li>✓ Growth Reports</li>
+          </ul>
+          <a href="#" class="card-link">Learn More →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="section section-dark" id="pricing">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Pricing</span>
+        <h2 class="section-title">Simple <span class="gradient-text">Pricing</span></h2>
+        <p class="section-sub">Transparent plans with no hidden fees</p>
+      </div>
+      <div class="pricing-toggle">
+        <span>Monthly</span>
+        <label class="toggle-switch">
+          <input type="checkbox" id="billingToggle" onchange="toggleBilling()"/>
+          <span class="toggle-slider"></span>
+        </label>
+        <span>Annual <span class="save-badge">Save 20%</span></span>
+      </div>
+      <div class="pricing-grid">
+        <div class="pricing-card glass">
+          <div class="plan-name">Basic</div>
+          <div class="plan-price"><span class="currency">$</span><span class="amount" data-monthly="49" data-annual="39">49</span><span class="period">/mo</span></div>
+          <p class="plan-desc">Perfect for startups and small businesses</p>
+          <ul class="plan-features">
+            <li><span class="check">✓</span> SEO Audit & Setup</li>
+            <li><span class="check">✓</span> 5 Social Media Posts/Week</li>
+            <li><span class="check">✓</span> Google Ads Management</li>
+            <li><span class="check">✓</span> Monthly Report</li>
+            <li><span class="cross">✗</span> Custom Website</li>
+            <li><span class="cross">✗</span> Dedicated Manager</li>
+          </ul>
+          <a href="#contact" class="btn-plan">Get Started</a>
+        </div>
+        <div class="pricing-card glass popular">
+          <div class="popular-badge">⭐ Most Popular</div>
+          <div class="plan-name">Pro</div>
+          <div class="plan-price"><span class="currency">$</span><span class="amount" data-monthly="99" data-annual="79">99</span><span class="period">/mo</span></div>
+          <p class="plan-desc">For growing businesses ready to scale</p>
+          <ul class="plan-features">
+            <li><span class="check">✓</span> Full SEO Strategy</li>
+            <li><span class="check">✓</span> Daily Social Media</li>
+            <li><span class="check">✓</span> Multi-Platform Ads</li>
+            <li><span class="check">✓</span> Weekly Reports</li>
+            <li><span class="check">✓</span> Landing Page Design</li>
+            <li><span class="cross">✗</span> Dedicated Manager</li>
+          </ul>
+          <a href="#contact" class="btn-glow">Get Started</a>
+        </div>
+        <div class="pricing-card glass">
+          <div class="plan-name">Premium</div>
+          <div class="plan-price"><span class="currency">$</span><span class="amount" data-monthly="199" data-annual="159">199</span><span class="period">/mo</span></div>
+          <p class="plan-desc">Enterprise-grade for maximum growth</p>
+          <ul class="plan-features">
+            <li><span class="check">✓</span> Advanced SEO + PR</li>
+            <li><span class="check">✓</span> Full Social Management</li>
+            <li><span class="check">✓</span> Unlimited Ad Campaigns</li>
+            <li><span class="check">✓</span> Real-time Dashboard</li>
+            <li><span class="check">✓</span> Custom Website + Store</li>
+            <li><span class="check">✓</span> Dedicated Manager</li>
+          </ul>
+          <a href="#contact" class="btn-plan">Get Started</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ANALYTICS -->
+  <section class="section" id="analytics">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Analytics</span>
+        <h2 class="section-title">Business <span class="gradient-text">Growth</span></h2>
+        <p class="section-sub">Real results from real campaigns</p>
+      </div>
+      <div class="analytics-layout">
+        <div class="analytics-stats">
+          <div class="a-stat glass">
+            <div class="a-stat-icon">📈</div>
+            <div class="a-stat-info">
+              <span class="a-stat-val" data-target="340">0</span><span>%</span>
+              <span class="a-stat-lbl">Avg Traffic Growth</span>
+            </div>
+          </div>
+          <div class="a-stat glass">
+            <div class="a-stat-icon">💰</div>
+            <div class="a-stat-info">
+              <span class="a-stat-val" data-target="520">0</span><span>%</span>
+              <span class="a-stat-lbl">Revenue Increase</span>
+            </div>
+          </div>
+          <div class="a-stat glass">
+            <div class="a-stat-icon">🎯</div>
+            <div class="a-stat-info">
+              <span class="a-stat-val" data-target="89">0</span><span>%</span>
+              <span class="a-stat-lbl">Lead Conversion</span>
+            </div>
+          </div>
+          <div class="a-stat glass">
+            <div class="a-stat-icon">⚡</div>
+            <div class="a-stat-info">
+              <span class="a-stat-val" data-target="98">0</span><span>%</span>
+              <span class="a-stat-lbl">Client Retention</span>
+            </div>
+          </div>
+        </div>
+        <div class="chart-box glass">
+          <div class="chart-header">
+            <h3>Revenue Growth Overview</h3>
+            <div class="chart-legend">
+              <span class="legend-dot" style="background:#00d4ff"></span>Revenue
+              <span class="legend-dot" style="background:#7c3aed;margin-left:12px"></span>Traffic
+            </div>
+          </div>
+          <canvas id="growthChart"></canvas>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="section section-dark" id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Testimonials</span>
+        <h2 class="section-title">What Clients <span class="gradient-text">Say</span></h2>
+        <p class="section-sub">Trusted by thousands of businesses worldwide</p>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testi-card glass">
+          <div class="stars">★★★★★</div>
+          <p>"NexaGrow tripled our organic traffic in just 3 months. Their SEO strategy is absolutely world-class. Highly recommend!"</p>
+          <div class="testi-author">
+            <img src="https://i.pravatar.cc/50?img=1" alt="client"/>
+            <div><strong>Sarah Johnson</strong><span>CEO, TechVibe</span></div>
+          </div>
+        </div>
+        <div class="testi-card glass">
+          <div class="stars">★★★★★</div>
+          <p>"Our eCommerce revenue went from $20K to $120K/month after switching to NexaGrow. The ROI is unbelievable!"</p>
+          <div class="testi-author">
+            <img src="https://i.pravatar.cc/50?img=3" alt="client"/>
+            <div><strong>Marcus Lee</strong><span>Founder, ShopNova</span></div>
+          </div>
+        </div>
+        <div class="testi-card glass">
+          <div class="stars">★★★★★</div>
+          <p>"The team is incredibly responsive and the results speak for themselves. Best digital marketing investment we've made."</p>
+          <div class="testi-author">
+            <img src="https://i.pravatar.cc/50?img=5" alt="client"/>
+            <div><strong>Priya Sharma</strong><span>CMO, BrandPulse</span></div>
+          </div>
+        </div>
+        <div class="testi-card glass">
+          <div class="stars">★★★★★</div>
+          <p>"From zero to 50K Instagram followers in 6 months. Their social media team is pure magic. Absolutely love working with them!"</p>
+          <div class="testi-author">
+            <img src="https://i.pravatar.cc/50?img=7" alt="client"/>
+            <div><strong>Alex Rivera</strong><span>Influencer & Brand Owner</span></div>
+          </div>
+        </div>
+        <div class="testi-card glass">
+          <div class="stars">★★★★★</div>
+          <p>"Our Google Ads ROAS went from 1.8x to 6.2x. The paid ads team knows exactly what they're doing. Phenomenal results!"</p>
+          <div class="testi-author">
+            <img src="https://i.pravatar.cc/50?img=9" alt="client"/>
+            <div><strong>David Kim</strong><span>Director, GrowthLabs</span></div>
+          </div>
+        </div>
+        <div class="testi-card glass">
+          <div class="stars">★★★★★</div>
+          <p>"The website they built for us converts at 8.4%. We've never seen numbers like this before. Truly exceptional work!"</p>
+          <div class="testi-author">
+            <img src="https://i.pravatar.cc/50?img=11" alt="client"/>
+            <div><strong>Emma Wilson</strong><span>Co-founder, Luxora</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Contact</span>
+        <h2 class="section-title">Let's <span class="gradient-text">Connect</span></h2>
+        <p class="section-sub">Ready to grow? Let's talk about your goals</p>
+      </div>
+      <div class="contact-layout">
+        <div class="contact-info">
+          <div class="contact-item glass">
+            <span class="contact-icon">📧</span>
+            <div><strong>Email Us</strong><span>hello@nexagrow.io</span></div>
+          </div>
+          <div class="contact-item glass">
+            <span class="contact-icon">📞</span>
+            <div><strong>Call Us</strong><span>+1 (800) 123-4567</span></div>
+          </div>
+          <div class="contact-item glass">
+            <span class="contact-icon">📍</span>
+            <div><strong>Office</strong><span>San Francisco, CA 94105</span></div>
+          </div>
+          <div class="contact-item glass">
+            <span class="contact-icon">⏰</span>
+            <div><strong>Hours</strong><span>Mon–Fri, 9AM–6PM PST</span></div>
+          </div>
+        </div>
+        <form class="contact-form glass" id="contactForm" onsubmit="submitContact(event)">
+          <div class="form-row">
+            <div class="input-group"><span class="input-icon">👤</span><input type="text" placeholder="Your Name" required/></div>
+            <div class="input-group"><span class="input-icon">✉️</span><input type="email" placeholder="Email Address" required/></div>
+          </div>
+          <div class="input-group"><span class="input-icon">📋</span><input type="text" placeholder="Subject"/></div>
+          <div class="input-group textarea-group"><span class="input-icon top">💬</span><textarea placeholder="Tell us about your project..." rows="5" required></textarea></div>
+          <button type="submit" class="btn-glow full-width">Send Message <span>→</span></button>
+          <p class="success-msg hidden" id="contactSuccess">✅ Message sent! We'll get back to you within 24 hours.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="nav-brand"><span class="logo-icon">⚡</span><span class="logo-text">NexaGrow</span></div>
+          <p>Empowering businesses with next-generation digital marketing and eCommerce solutions.</p>
+          <div class="social-links">
+            <a href="#" class="social-btn">𝕏</a>
+            <a href="#" class="social-btn">in</a>
+            <a href="#" class="social-btn">f</a>
+            <a href="#" class="social-btn">▶</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul><li><a href="#">SEO Optimization</a></li><li><a href="#">Social Media</a></li><li><a href="#">Paid Ads</a></li><li><a href="#">Web Development</a></li></ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul><li><a href="#">About Us</a></li><li><a href="#">Case Studies</a></li><li><a href="#">Blog</a></li><li><a href="#">Careers</a></li></ul>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <ul><li><a href="#">Privacy Policy</a></li><li><a href="#">Terms of Service</a></li><li><a href="#">Cookie Policy</a></li><li><a href="#">GDPR</a></li></ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 NexaGrow. All rights reserved. Built with ❤️ for growth.</p>
+      </div>
+    </div>
+  </footer>
+
+</div><!-- end mainSite -->
+
+<script src="app.js"></script>
+</body>
+</html>
